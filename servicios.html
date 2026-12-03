@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios y tarifas | SoporTEC</title>
+  <meta name="description" content="Catálogo de servicios técnicos de SoporTEC con tarifas aproximadas: limpieza interna, formateo, SSD y eliminación de virus.">
+  <meta name="keywords" content="soporte técnico, reparación de laptops, mantenimiento de PC, formateo, seguimiento de reparaciones, Comas, Lima, Perú">
+  <link rel="icon" type="image/svg+xml" href="img/logo-soportec.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="logo" href="index.html" aria-label="SoporTEC, ir al inicio">
+        <img class="logo__icono" src="img/logo-soportec.svg" width="44" height="44" alt="">
+        <span class="logo__texto">
+          <span class="logo__nombre">Sopor<span class="logo__tec">TEC</span></span>
+          <small class="logo__lema">Soporte técnico</small>
+        </span>
+      </a>
+
+      
+      <button class="menu-boton" id="menuBoton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuNav">&#9776;</button>
+
+      <nav class="menu" id="menuNav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html" class="activo" aria-current="page">Servicios</a></li>
+          <li><a href="seguimiento.html">Seguimiento</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="pagina-titulo">
+      <div class="contenedor con-foto">
+        <div>
+          <h1>Servicios técnicos y tarifas aproximadas</h1>
+          <p>Elige el servicio que necesitas. El precio final se confirma después del diagnóstico.</p>
+        </div>
+        <figure class="foto foto--chica">
+          <img src="img/servicios-encabezado.jpg" width="678" height="452" decoding="async"
+               alt="Técnico con guante azul sosteniendo un procesador sobre una placa base">
+        </figure>
+      </div>
+    </section>
+
+    
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <h2 id="titulo-catalogo" class="solo-lectores">Catálogo de servicios</h2>
+        
+        <div class="catalogo" id="catalogo" aria-live="polite">
+          <p class="estado-carga">Cargando servicios…</p>
+        </div>
+        <p class="nota">Las tarifas son referenciales y pueden variar según el estado del equipo.</p>
+        <div class="garantia">
+          <h2>30 días de respaldo técnico formal</h2>
+          <p>Todos nuestros servicios incluyen garantía. <a href="contacto.html">Solicita tu cotización</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="pie">
+    <div class="contenedor pie__grid">
+
+      
+      <section class="pie__col pie__marca" aria-label="Sobre SoporTEC">
+        <a class="pie__logo" href="index.html" aria-label="SoporTEC, ir al inicio">
+          <img src="img/logo-soportec.svg" width="44" height="44" alt="">
+          <span>Sopor<span class="logo__tec">TEC</span></span>
+        </a>
+        <p>Soporte técnico de laptops y PCs en Comas, Lima. Diagnóstico claro, precios transparentes y 30 días de respaldo técnico.</p>
+        <ul class="redes" aria-label="Redes sociales de SoporTEC">
+          <li><a class="red" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="SoporTEC en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="red" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="SoporTEC en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="red" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="SoporTEC en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.5 3c.3 2.3 1.7 4 4 4.3v3.2a7.6 7.6 0 0 1-4-1.2v6.2a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.3a2.4 2.4 0 1 0 1.5 2.2V3h3.2z"/></svg></a></li>
+          <li><a class="red" href="https://wa.me/51999888777" target="_blank" rel="noopener" aria-label="SoporTEC en WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .7c-.8-.4-1.5-1.1-1.9-1.9l.7-1-1-2z"/></svg></a></li>
+        </ul>
+      </section>
+
+      
+      <nav class="pie__col" aria-labelledby="pie-navegar">
+        <h2 id="pie-navegar">Navegar</h2>
+        <ul class="pie__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="seguimiento.html">Seguimiento</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      
+      <section class="pie__col" aria-labelledby="pie-contacto">
+        <h2 id="pie-contacto">Contacto</h2>
+        <ul class="pie__datos">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Comas, Lima, Perú</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="https://wa.me/51999888777" target="_blank" rel="noopener">+51 999 888 777</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Lun. a sáb., 9 a. m. a 7 p. m.</span></li>
+        </ul>
+      </section>
+    </div>
+
+    
+    <div class="pie__copy">
+      <p>SoporTEC © <span id="anio">2026</span> — Soporte Técnico de Laptops y PCs (Comas, Lima, Perú)</p>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
